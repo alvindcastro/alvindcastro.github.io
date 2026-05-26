@@ -1,3 +1,8 @@
+---
+title: "Carlang"
+date: 2026-05-26T00:00:00Z
+---
+
 # Building Carlang: Turning Dota 2 Invoker into a Programming Language
 
 I have played Dota since the Warcraft 3 custom map days, and Invoker always felt different from every other hero. Most heroes give you fixed abilities. Invoker gives you three spell components and asks you to combine them into the right spell before you cast.
