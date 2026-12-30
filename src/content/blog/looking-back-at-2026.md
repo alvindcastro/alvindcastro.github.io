@@ -31,6 +31,12 @@ In the spring I was trying to figure out what would make a lead worth sending he
 
 At Douglas I’d spent a fair bit of time making it easier for someone to work out what had happened to a test that ran overnight. Apparently I’d gone home and given myself much the same job.
 
+## Checking the answers
+
+My side projects are also where I do a fair bit of tinkering with AI. This year that included [tracing a coding agent on my desktop](https://alvindcastro.github.io/blog/notes-on-instrumenting-a-local-coding-agent/) to see where the time was going, and writing evals for a couple of my own apps. One is [a demo that answers student questions](https://github.com/alvindcastro/askoc-mvp) using made-up records. The test questions spell out where an answer should come from, what the app should do next and whether a person should take over. If a transcript is stuck because of a financial hold, the app should open a case for staff and leave the payment reminder alone.
+
+Group Scout has its own set, including a made-up permit with someone’s phone number and email address on it. Neither one should end up in the lead. By default these evals don’t call a live model, so they mostly tell me whether the code around it is doing its job. Whether the model would get a real permit right is a separate question.
+
 ## Looking ahead to 2027
 
 I’ll be joining Adaptive Technical in January as an AI and Automation Developer. I’ve been using AI to help me write software for a while now, and it’s become much easier to get a working version of an idea together. I’m still working out how many of those ideas I’d like to be maintaining a year from now. Git can tell you when I committed a change, right down to the second. If you’d like to know why I made it, we’re both hoping I wrote a decent commit message.
