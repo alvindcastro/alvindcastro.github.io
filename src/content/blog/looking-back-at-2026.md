@@ -17,7 +17,7 @@ Some of the automation was much smaller. I keep coming back to a little utility 
 
 In November, an outage meant we needed a temporary way to keep applications open. An online form let us collect them, but it left the admissions team with a spreadsheet full of information to enter into the student information system.
 
-The college already had a way to import applications from XML files, so I wrote a Python script that took the responses from the spreadsheet and produced the files the import expected. The form and the script were temporary, but everything after them was a process the team already knew. It also saved someone from having to type in everything the applicants had just typed in.
+The college already had a way to import applications from XML files, so I wrote a Python script that took the responses from the spreadsheet and produced the files the import expected. That saved someone from having to type in everything the applicants had just typed in. The form and the script were temporary, but everything after them was a process the team already knew.
 
 Our team was selected for the President’s Team Excellence Award for that work. I’m particularly grateful to the colleagues who helped me understand what needed to happen to each application after someone clicked Submit.
 
@@ -33,9 +33,9 @@ At Douglas I’d spent a fair bit of time making it easier for someone to work o
 
 ## Checking the answers
 
-My side projects are also where I do a fair bit of tinkering with AI. This year that included [tracing a coding agent on my desktop](https://alvindcastro.github.io/blog/notes-on-instrumenting-a-local-coding-agent/) to see where the time was going, and writing evals for a couple of my own apps. One is [a demo that answers student questions](https://github.com/alvindcastro/askoc-mvp) using made-up records. The test questions spell out where an answer should come from, what the app should do next and whether a person should take over. If a transcript is stuck because of a financial hold, the app should open a case for staff and leave the payment reminder alone.
+I’ve been tinkering with AI in my side projects, too. That’s included [tracing a coding agent on my desktop](https://alvindcastro.github.io/blog/notes-on-instrumenting-a-local-coding-agent/) to see where the time was going, and writing evals for a couple of my own apps. One is [a demo that answers student questions](https://github.com/alvindcastro/askoc-mvp) using made-up records. The test questions spell out where an answer should come from, what the app should do next and whether a person should take over. If a transcript is stuck because of a financial hold, the app should open a case for staff and leave the payment reminder alone.
 
-Group Scout has its own set, including a made-up permit with someone’s phone number and email address on it. Neither one should end up in the lead. By default these evals don’t call a live model, so they mostly tell me whether the code around it is doing its job. Whether the model would get a real permit right is a separate question, and it’s one I’d like to spend more time on.
+Group Scout has its own set, including a made-up permit with someone’s phone number and email address on it. Neither one should end up in the lead. By default these evals don’t call a live model, so they mostly tell me whether the code around the model is doing its job. Whether the model itself would get a real permit right is a separate question, and it’s one I’d like to spend more time on.
 
 ## Looking ahead to 2027
 
