@@ -37,7 +37,7 @@ Group Scout has its own set, including a made-up permit with someone’s phone n
 
 ## Looking ahead to 2027
 
-In January I’ll be joining Adaptive Technical as an AI and Automation Developer. This year the automation was mostly at work and a lot of the AI tinkering was at home, so it’s convenient to find them both in the same job title.
+In January I’ll be joining Adaptive Technical to work on AI and automation. This year the automation was mostly at work and a lot of the AI tinkering was at home, so it’s convenient to find them both in the same job.
 
 I’ve been using AI to help me write software for a while now, and it’s become much easier to get a working version of an idea together. I’m still working out how many of those ideas I’d like to be maintaining a year from now. Git can tell you when I committed a change, right down to the second. If you’d like to know why I made it, we’re both hoping I wrote a decent commit message.
 
