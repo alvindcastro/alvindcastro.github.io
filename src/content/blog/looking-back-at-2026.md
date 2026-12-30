@@ -5,8 +5,6 @@ date: 2026-12-29T12:00:00Z
 
 I finished up at Douglas College on December 23, a little over two and a half years after I started. I spent part of the month walking colleagues through some of the software I’d built so they could look after it once I’d left.
 
-Git can tell you when I committed a change, right down to the second. If you’d like to know why I made it, we’re both hoping I wrote a decent commit message.
-
 ## A query I could run
 
 I keep coming back to a little utility I built for a colleague who needed to look up an identifier using an email address. We already had a query that did exactly that. The utility let them enter the address and get the answer without having to open a database client and run the query themselves. I wonder how many times I’ve thought I’d solved a problem because I had a query I could run.
@@ -27,6 +25,6 @@ At Douglas I’d spent a fair bit of time making it easier for someone to work o
 
 ## Looking ahead to 2027
 
-I’ll be joining Adaptive Technical on January 4 as an AI and Automation Developer. I’ve been using AI to help me write software for a while now, and it’s become much easier to get a working version of an idea together. I’m still working out how many of those ideas I’d like to be maintaining a year from now. For the ones I keep, I’d like something better to go on than my commit messages.
+I’ll be joining Adaptive Technical on January 4 as an AI and Automation Developer. I’ve been using AI to help me write software for a while now, and it’s become much easier to get a working version of an idea together. I’m still working out how many of those ideas I’d like to be maintaining a year from now. Git can tell you when I committed a change, right down to the second. If you’d like to know why I made it, we’re both hoping I wrote a decent commit message.
 
 Back in March, I [wrote about wanting to keep a record of my decisions](https://alvindcastro.github.io/blog/notes-on-building-small-useful-systems/) while I could still remember what else I’d considered. Going by the dates on this blog, you’d think I’d had a busy spring and taken the rest of the year off. My goal for 2027 is to publish a post here once a month. I could probably put together a little application to keep track of that. I’m going to try a calendar first.
