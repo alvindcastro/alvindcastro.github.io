@@ -3,15 +3,23 @@ title: "Looking back at 2026"
 date: 2026-12-29T12:00:00Z
 ---
 
-I finished up at Douglas College in December, a little over two and a half years after I started. I spent part of the month walking colleagues through some of the software I’d built so they could look after it once I’d left.
+I finished up at Douglas College in December, a little over two and a half years after I started. I spent part of the month walking colleagues through some of the automation I’d built so they could look after it once I’d left.
 
-## A query I could run
+## Before the first click
 
-I keep coming back to a little utility I built for a colleague who needed to look up an identifier using an email address. We already had a query that did exactly that. The utility let them enter the address and get the answer without having to open a database client and run the query themselves. I wonder how many times I’ve thought I’d solved a problem because I had a query I could run.
+A good part of that automation was for testing. I built a platform in Java and Spring Boot that ran Playwright tests against Ellucian Banner, including overnight when there was nobody around to watch. It kept the screenshots, logs and history from each run, and I added AI-generated summaries of the failures so we’d know where to start looking.
 
-An outage in November had a bit of that in it, too. We needed a temporary way to keep applications open. An online form let us collect them, but it left the admissions team with a spreadsheet full of information to enter into the student information system. The college already had a way to import applications from XML files, so my part was to write a Python script that took the responses from the spreadsheet and produced the files our existing process expected. That saved someone from having to type in everything the applicants had just typed in.
+Sometimes it took longer to get everything ready for a test than it did to write it. I’d sit down with someone to go over the steps I wanted to automate, and before we’d even got to the first click, we’d be talking about what another department had to do for a record to show up on that screen. I learned a lot about how the college worked in those conversations.
 
-Our team was selected for the President’s Team Excellence Award for that work. I’m particularly grateful to the colleagues who helped me understand what needed to happen to each application after someone clicked Submit. I learned a lot about how the college worked from conversations like those. When I sat down with someone to go over a test I wanted to automate in Ellucian Banner, we’d be talking about what another department had to do for a record to show up on the screen before we’d even got to the first click.
+Some of the automation was much smaller. I keep coming back to a little utility I built for a colleague who needed to look up an identifier using an email address. We already had a query that did exactly that. The utility let them enter the address and get the answer without having to open a database client and run the query themselves. I wonder how many times I’ve thought I’d solved a problem because I had a query I could run.
+
+## Keeping applications open
+
+In November, an outage meant we needed a temporary way to keep applications open. An online form let us collect them, but it left the admissions team with a spreadsheet full of information to enter into the student information system.
+
+The college already had a way to import applications from XML files, so I wrote a Python script that took the responses from the spreadsheet and produced the files the import expected. The form and the script were temporary, but everything after them was a process the team already knew. It also saved someone from having to type in everything the applicants had just typed in.
+
+Our team was selected for the President’s Team Excellence Award for that work. I’m particularly grateful to the colleagues who helped me understand what needed to happen to each application after someone clicked Submit.
 
 ## Monday mornings
 
