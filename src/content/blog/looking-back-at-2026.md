@@ -27,7 +27,7 @@ My wife works in hotel sales. When a contractor brings in a crew from out of tow
 
 That became [Group Scout](https://alvindcastro.github.io/groupscout-blog/blog/origin-story/), a personal project I’ve been working on outside of work. A permit might tell us who the contractor was. Whether the crew was coming from out of town and needed rooms was another question. My wife could open the original permit on her phone from the [Monday morning Slack digest](https://alvindcastro.github.io/groupscout-blog/blog/the-slack-digest/) and decide whom to call.
 
-In the spring I was trying to figure out what would make a lead worth sending her. By December I was working on what to tell her when there was nothing to send. An empty list could mean Group Scout had checked all the sources and found nothing worth following up on. It could also mean a page was unreadable or the scoring had failed, and the message looked the same either way. I [changed the report](https://github.com/alvindcastro/groupscout/commit/168d385df6ef9cb8775c43d1e338bfeff72b7536) so she could tell which kind of morning she was having.
+In the spring I was trying to figure out what would make a lead worth sending her. By December I was working on what to tell her when there was nothing to send. An empty list could mean Group Scout had checked all the sources and found nothing worth following up on. It could also mean a page was unreadable or the scoring had failed, and the message looked the same either way. I [changed the report](https://github.com/alvindcastro/groupscout/commit/5b34239e69c186ebc7091b89d2af22a2273b12cb) so she could tell which kind of morning she was having.
 
 ## Checking the answers
 
