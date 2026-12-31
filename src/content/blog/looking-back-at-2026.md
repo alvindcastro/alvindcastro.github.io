@@ -3,7 +3,7 @@ title: "Looking back at 2026"
 date: 2026-12-29T12:00:00Z
 ---
 
-I finished up at Douglas College in December, a little over two and a half years after I started. I spent part of the month walking colleagues through some of the automation I’d built so they could look after it once I’d left.
+In December, I finished up at the college where I’d worked for a little over two and a half years. I spent part of my last month walking colleagues through some of the automation I’d built so they could look after it once I’d left.
 
 ## Before the first click
 
@@ -19,7 +19,7 @@ One of the more memorable projects this year involved helping maintain continuit
 
 I worked on a small automation in Python that helped bridge the gap. Writing the code was only part of the job. Getting it to fit into the existing process took plenty of conversations with colleagues who understood what needed to happen to each application.
 
-Our team was selected for the President’s Team Excellence Award for that work. I’m particularly grateful to the colleagues who helped me understand the admissions process and worked with me to get the solution in place.
+Our team received an award for that work. I’m particularly grateful to the colleagues who helped me understand the admissions process and worked with me to get the solution in place.
 
 ## Monday mornings
 
@@ -41,7 +41,7 @@ One of the deliberately bad summaries in the eval recommends refunding the paren
 
 ## Looking ahead to 2027
 
-Come January, I’ll be joining Adaptive Technical to work on AI and automation. I’ve already been mixing the two, whether that was summarizing test failures at Douglas or scoring hotel leads at home. I’m looking forward to applying what I’ve learned over the past few years to a wider range of business problems.
+Come January, I’ll be starting a new job in AI and automation. I’ve already been mixing the two, whether that was summarizing test failures at the college or scoring hotel leads at home. I’m looking forward to working with clients across different industries and getting a better understanding of how they decide which problems are worth automating.
 
 I’ve been using AI to help me write software for a while now, and it’s become much easier to get a working version of an idea together. I’m still working out how many of those ideas I’d like to be maintaining a year from now. Git can tell you when I committed a change, right down to the second. If you’d like to know why I made it, we’re both hoping I wrote a decent commit message.
 
