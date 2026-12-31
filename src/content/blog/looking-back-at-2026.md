@@ -25,6 +25,10 @@ By December I was working on what to send her on a Monday morning when I had no 
 
 I ran into another version of that problem in Municipal IQ, a little Go project I started to see how a city might test a change of financial systems. In my test data, a parent pays $125 for swimming lessons. The payment shows up in the old system but is missing from the batch I’m checking in the new one. One of the deliberately bad summaries I wrote recommends a refund. For all we know from those files, the payment could be in the next batch.
 
+I also built a small pilot using retrieval-augmented generation (RAG) to answer questions about technical documentation. When someone asked it something, it searched the documents first and passed the closest matches to the model along with the question. The model was told to answer from those passages and to say so if they didn’t cover it. The answer came back with its sources, so anyone who wanted to could go and read the original.
+
+Telling a model to do that doesn’t mean it will, which is why I’ve been writing evals for my own projects. The ones for Municipal IQ reject that refund, and they’ll also reject an otherwise correct draft if I change $125 to $125.01. The ones for Group Scout include a made-up permit with someone’s phone number and email address on it. Neither one should end up in the lead. By default these evals don’t call a live model, so they mostly tell me whether the code around the model is doing its job. Whether the model itself would get a real permit right is a separate question, and it’s one I’d like to spend more time on.
+
 ## Looking ahead to 2027
 
 In January I’ll be starting a new job in AI and automation, working with clients across different industries. I’ve been thinking about what I’d have quoted for that little database utility if my colleague had been a prospective client.
@@ -33,9 +37,7 @@ I could probably estimate how long it would take me to build. I’d have a much 
 
 I’d like to move towards solution architecture, and I’m looking forward to seeing how those early conversations turn into a proposal. By December I hope to have a few systems in production and a chance to go back to the people using them to find out how much work we actually saved them.
 
-I expect to spend quite a bit of time with Power Automate, SharePoint and Copilot Studio. I’m particularly interested in getting the people who’ll be using an AI application involved in writing the test cases. In the swimming lessons example, I can get my code to flag a one-cent discrepancy. I’d want to sit down with someone who handles payments to find out what else they’d check before issuing a refund.
-
-I’ve been using coding agents for a while now, and I’m still working out how much time I’d be willing to take off an estimate on their account. Say we quote a fixed price for an integration and allow five days for it. If a coding agent helps me deliver it in three, we’ve done quite well out of it. What happens to the price of the next job once everybody quoting on it can do it in three days?
+I’ve been using coding agents for a while now. I’ve been [tracing one on my desktop](https://alvindcastro.github.io/blog/notes-on-instrumenting-a-local-coding-agent/) to see where the time was going, and I’m still working out how much time I’d be willing to take off an estimate on their account. Say we quote a fixed price for an integration and allow five days for it. If a coding agent helps me deliver it in three, we’ve done quite well out of it. What happens to the price of the next job once everybody quoting on it can do it in three days?
 
 That might put the work within reach of a business that’s been making do with a particularly awkward spreadsheet for years. It might also mean a company can get through next year’s work without filling a vacancy. I’m less convinced than I used to be that seniority offers much protection, given how often I already ask an agent to help me investigate a problem or review a change.
 
