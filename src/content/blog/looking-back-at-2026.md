@@ -35,6 +35,10 @@ Group Scout isn’t the only place I’ve been tinkering with AI. I’ve also be
 
 Telling a model to do that doesn’t mean it will, which is why I’ve been writing evals for my own projects. The ones for Group Scout include a made-up permit with someone’s phone number and email address on it. Neither one should end up in the lead. By default these evals don’t call a live model, so they mostly tell me whether the code around the model is doing its job. Whether the model itself would get a real permit right is a separate question, and it’s one I’d like to spend more time on.
 
+I came back to the question of what a missing record means in Municipal IQ, a little Go project I started to learn how a city might test a change of financial systems. In one of the examples, a parent pays $125 for swimming lessons. The payment shows up in the old system’s records and disappears from the new one. Since I made up the transactions, I had the unfair advantage of knowing which row I’d left out.
+
+One of the deliberately bad summaries in the eval recommends refunding the parent. All the files tell us is that the payment is missing from that batch. It might turn up in the next one. The checker rejects the refund instruction, and it’ll also reject an otherwise correct draft if I change $125 to $125.01. So far I’ve been able to supply all the wrong answers I need without calling a model.
+
 ## Looking ahead to 2027
 
 Come January, I’ll be joining Adaptive Technical to work on AI and automation. I’ve already been mixing the two, whether that was summarizing test failures at Douglas or scoring hotel leads at home. I’m looking forward to applying what I’ve learned over the past few years to a wider range of business problems.
